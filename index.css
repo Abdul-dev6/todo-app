@@ -1,0 +1,33 @@
+body{
+    
+    text-align: center;
+    margin: 0 auto;
+    font-size: larger;
+}
+#text{
+    height: 25px;
+}
+.mar{
+    margin-top: 5px;
+    margin-left: 5px;
+    padding: 6px;
+    width: 50px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    flex-direction: row;
+    justify-content: baseline;
+     cursor: pointer;
+    
+}
+
+
+.seq{
+    display: block;
+    align-items: center;
+    justify-content: baseline;
+    gap: 6px;
+   
+}
+ 
